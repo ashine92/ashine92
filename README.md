@@ -32,34 +32,25 @@ I'm a passionate developer with a strong interest in **AI/ML**, **IoT/Embedded S
 
 Here are some of the standout projects I've worked on:
 
-1. **[EnglishApp](https://github.com/ashine92/EnglishApp)**  
-   _Smart English vocabulary learning app powered by Google Gemini AI._  
-   **Languages:** ![Kotlin Badge](https://img.shields.io/badge/Kotlin-98%25-%230095D5?style=flat-square)  
-   This app redefines language learning through cutting-edge AI, providing personalized vocabulary suggestions.
-
-2. **[Sky WebApp](https://github.com/ashine92/sky-webapp)**  
+1. **[Sky WebApp](https://github.com/ashine92/sky-webapp)**  
    _A comprehensive real-time drone surveillance and flood rescue system._  
    **Languages:** ![Python Badge](https://img.shields.io/badge/Python-44.8%25-%23FFD43B?style=flat-square) ![JavaScript Badge](https://img.shields.io/badge/JavaScript-28.2%25-%23F7DF1E?style=flat-square) ![HTML Badge](https://img.shields.io/badge/HTML-24.4%25-%23E34F26?style=flat-square) ![CSS Badge](https://img.shields.io/badge/CSS-2.6%25-%231572B6?style=flat-square)  
    Combines modern web technologies and Python to enable live GPS tracking and object detection during flood rescue operations.
 
-3. **[AIoT Health Monitoring System](https://github.com/ashine92/AIoT-Health-Monitoring-System)**  
+2. **[AIoT Health Monitoring System](https://github.com/ashine92/AIoT-Health-Monitoring-System)**  
    _A wearable AIoT system for real-time health risk assessment using ESP32-S3._  
    **Languages:** ![Jupyter Badge](https://img.shields.io/static/v1?label=Jupyter&message=55.7%&color=f37626) ![C Badge](https://img.shields.io/badge/C-31.3%25-%2300599c) ![C++ Badge](https://img.shields.io/badge/C++-9.8%25-%23f34b7d)  
    This system leverages AI and IoT for continuous health monitoring and risk analysis.
 
-4. **[Sleep Stage Classification from EEG](https://github.com/ashine92/Sleep-Stage-Classification-from-Single-Channel-EEG)**  
+3. **[Sleep Stage Classification from EEG](https://github.com/ashine92/Sleep-Stage-Classification-from-Single-Channel-EEG)**  
    _Classifies human sleep stages using deep learning on EEG signals._  
    **Languages:** ![Jupyter Badge](https://img.shields.io/static/v1?label=Jupyter&message=99.8%&color=f37626)  
    An AI-driven solution for EEG-based sleep studies, using the PhysioNet Sleep-EDF dataset.
 
-5. **[Smart Clothes Drying Rack](https://github.com/ashine92/Smart-Clothes-Drying-Rack)**  
-   _An IoT-based automatic clothes drying system with weather sensing._  
-   **Languages:** ![C++ Badge](https://img.shields.io/badge/C++-83.8%25-%23f34b7d) ![C Badge](https://img.shields.io/badge/C-16.2%25-%2300599c)  
-   Integrates IoT technology for smart home automation.
-
-6. **[Embedded Engineering Roadmap](https://github.com/ashine92/Embedded-Engineering-Roadmap)**  
-   _A comprehensive roadmap for aspiring Embedded Systems Engineers._  
-   A curated resource to guide your journey through embedded systems development.
+4. **[EnglishApp](https://github.com/ashine92/EnglishApp)**  
+   _Smart English vocabulary learning app powered by Google Gemini AI._  
+   **Languages:** ![Kotlin Badge](https://img.shields.io/badge/Kotlin-98%25-%230095D5?style=flat-square)  
+   This app redefines language learning through cutting-edge AI, providing personalized vocabulary suggestions.
 ---
 
 ## 📊 GitHub Stats
