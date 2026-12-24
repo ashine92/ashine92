@@ -9,6 +9,8 @@
 <!-- Profile Views -->
 <img src="https://komarev.com/ghpvc/?username=ashine92&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_my_website-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://ashine92-portfolio.vercel.app)
+
 </div>
 
 ---
@@ -132,6 +134,7 @@ Here are some of the standout projects I've worked on:
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-ashine92-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashine92)
+[![Portfolio](https://img.shields.io/badge/Portfolio-a%24hine-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://ashine92-portfolio.vercel.app)
 
 Feel free to connect or reach out to me via: nguyenatm0902@gmail.com
 ### Let's collaborate and build something amazing together! 🚀
