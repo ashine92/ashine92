@@ -34,11 +34,10 @@ I'm a passionate developer with a strong interest in **AI/ML**, **IoT/Embedded S
 
 Here are some of the standout projects I've worked on:
 
-1. **[Sky WebApp](https://github.com/ashine92/sky-webapp)**  
-   _A comprehensive real-time drone surveillance and flood rescue system._  
-   **Languages:** ![Python Badge](https://img.shields.io/badge/Python-44.8%25-%23FFD43B?style=flat-square) ![JavaScript Badge](https://img.shields.io/badge/JavaScript-28.2%25-%23F7DF1E?style=flat-square) ![HTML Badge](https://img.shields.io/badge/HTML-24.4%25-%23E34F26?style=flat-square) ![CSS Badge](https://img.shields.io/badge/CSS-2.6%25-%231572B6?style=flat-square)  
-   Combines modern web technologies and Python to enable live GPS tracking and object detection during flood rescue operations.
-
+1. **[Smart-Farm-AIoT](https://github.com/ashine92/Smart-Farm-AIoT)**  
+   _An AIoT monitoring and decision-support system for MD2 pineapple farms._  
+   **Languages:** ![Python Badge](https://img.shields.io/badge/Python-48.5%25-%233776AB?style=flat-square) ![C Badge](https://img.shields.io/badge/C-30.0%25-%2300599C?style=flat-square) ![JavaScript Badge](https://img.shields.io/badge/JavaScript-18.3%25-%23F7DF1E?style=flat-square) ![HTML Badge](https://img.shields.io/badge/HTML-1.6%25-%23E34F26?style=flat-square)  
+   Integrates IoT sensors, STM32/ESP32 firmware, FAO-56 irrigation analysis, RAG-based agronomic knowledge, disease diagnosis and safe pump control.
 2. **[AIoT Health Monitoring System](https://github.com/ashine92/AIoT-Health-Monitoring-System)**  
    _A wearable AIoT system for real-time health risk assessment using ESP32-S3._  
    **Languages:** ![Jupyter Badge](https://img.shields.io/static/v1?label=Jupyter&message=55.7%&color=f37626) ![C Badge](https://img.shields.io/badge/C-31.3%25-%2300599c) ![C++ Badge](https://img.shields.io/badge/C++-9.8%25-%23f34b7d)  
